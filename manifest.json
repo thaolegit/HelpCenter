@@ -10,7 +10,7 @@
         {
           "identifier": "brand_color",
           "type": "color",
-          "description": "Primary pastel pink brand color",
+          "label": "Brand Color",
           "value": "#D687B3"
         }
       ]
