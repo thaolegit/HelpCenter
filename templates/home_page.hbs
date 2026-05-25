@@ -1,0 +1,44 @@
+<section class="hero-section">
+  <div class="hero-eyebrow">
+    <span>💖 A Lover's Knowledge Base & Support</span>
+  </div>
+  <h1 class="hero-title">
+    Have a Question?<br>
+    <span>Let's Fill Your <em>Blank Space.</em></span>
+  </h1>
+  
+  <div class="search-box" style="margin-top: 30px;">
+    {{search submit=false instant=settings.instant_search placeholder="Search for recipes, delivery options, orders..."}}
+  </div>
+</section>
+
+<div class="container">
+  <div style="text-align: center; margin-bottom: 40px;">
+    <p style="font-size: 11px; text-transform: uppercase; letter-spacing: 0.3em; color: #D687B3; margin-bottom: 5px;">Help Centers</p>
+    <h2 style="font-size: 32px; margin: 0; font-weight: 700;">Slices of Knowledge</h2>
+  </div>
+
+  <section class="category-grid">
+    {{#each categories}}
+      <a href="{{url}}" class="custom-card">
+        <div class="card-eyebrow">Information Category</div>
+        <h3 class="card-title">{{name}}</h3>
+        <p class="card-desc">
+          {{#if description}}
+            {{description}}
+          {{else}}
+            View articles regarding your orders, cake options, tracking parameters, and store information.
+          {{/if}}
+        </p>
+      </a>
+    {{/each}}
+  </section>
+
+  {{#if help_center.community_enabled}}
+    <div style="margin-top: 60px; background: #FBCFE8; padding: 40px; border-radius: 24px; text-align: center; box-shadow: 0 4px 20px rgba(214,135,179,0.1);">
+      <h3 style="font-size: 24px; margin: 0 0 10px 0; color: #4A5568;">Long Live the Community</h3>
+      <p style="color: #4A5568; max-w: 500px; margin: 0 auto 20px auto; font-size: 14px;">Connect with fellow Swifties to talk about recipe concepts or coordinate event pre-orders!</p>
+      {{link 'community' class='submit-btn'}}
+    </div>
+  {{/if}}
+</div>

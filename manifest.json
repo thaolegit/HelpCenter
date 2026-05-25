@@ -1,0 +1,19 @@
+{
+  "name": "Lover Theme (Taylor's Version)",
+  "version": "1.0.0",
+  "author": "Thao Le",
+  "api_version": 3,
+  "settings": [
+    {
+      "label": "Colors",
+      "variables": [
+        {
+          "identifier": "brand_color",
+          "type": "color",
+          "description": "Primary pastel pink brand color",
+          "value": "#D687B3"
+        }
+      ]
+    }
+  ]
+}

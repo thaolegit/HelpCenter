@@ -1,0 +1,153 @@
+/* GLOBAL THEME PARAMETERS - LOVER COFFEE SHOP STYLE */
+:root {
+  --primary-color: #D687B3;          /* Pastel Pink */
+  --accent-color: #FBCFE8;           /* Light Pink Accent */
+  --bg-color: #FFF5F7;               /* Dreamy Soft Pink-White */
+  --text-color: #4A5568;             /* Dark Gray Slate Text */
+  --card-bg: #FFFFFF;
+  --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --border-radius: 20px;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font-family);
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* HERO BANNER SECTION */
+.hero-section {
+  position: relative;
+  background: linear-gradient(180deg, rgba(251,207,232,0.4) 0%, rgba(255,245,247,1) 100%);
+  padding: 80px 20px;
+  text-align: center;
+  border-bottom: 1px solid rgba(214, 135, 179, 0.2);
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  color: rgba(74, 85, 104, 0.7);
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(4px);
+  padding: 6px 16px;
+  border-radius: 9999px;
+  border: 1px solid rgba(214, 135, 179, 0.2);
+  margin-bottom: 20px;
+}
+
+.hero-title {
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #2D3748;
+  margin: 0 0 15px 0;
+}
+
+.hero-title em {
+  font-style: italic;
+  background: linear-gradient(to right, #D687B3, #B83280);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.search-box input[type="search"] {
+  width: 100%;
+  max-width: 500px;
+  padding: 14px 24px;
+  border-radius: 30px;
+  border: 1px solid rgba(214, 135, 179, 0.3);
+  box-shadow: 0 10px 25px -5px rgba(214, 135, 179, 0.1);
+  font-size: 15px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+.search-box input[type="search"]:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 10px 25px -5px rgba(214, 135, 179, 0.25);
+}
+
+/* HELP CENTER GRID BLOCKS */
+.container {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.custom-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  padding: 30px;
+  border: 1px solid rgba(214, 135, 179, 0.15);
+  box-shadow: 0 4px 20px rgba(214, 135, 179, 0.04);
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-align: left;
+}
+
+.custom-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(214, 135, 179, 0.1);
+  text-decoration: none;
+}
+
+.card-eyebrow {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--primary-color);
+  margin-bottom: 8px;
+}
+
+.card-title {
+  font-size: 22px;
+  margin: 0 0 10px 0;
+  color: #2D3748;
+}
+
+.card-desc {
+  font-size: 14px;
+  color: #718096;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* SUBMIT BUTTONS */
+.submit-btn {
+  display: inline-block;
+  background: #2D3748;
+  color: white !important;
+  padding: 12px 30px;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+  transition: opacity 0.2s;
+}
+
+.submit-btn:hover {
+  opacity: 0.9;
+  text-decoration: none;
+}
