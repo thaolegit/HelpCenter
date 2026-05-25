@@ -1,13 +1,13 @@
-{{> document_head title=section.title }}
-{{> header }}
+{{document_head title=section.name}}
+{{header}}
 <main>
   <section>
-    <h2>{{section.title}}</h2>
+    <h2>{{section.name}}</h2>
     <ul>
       {{#each section.articles}}
-        <li><a href="{{this.url}}">{{this.title}}</a></li>
+        <li><a href="{{this.url}}">{{this.name}}</a></li>
       {{/each}}
     </ul>
   </section>
 </main>
-{{> footer }}
+{{footer}}
